@@ -87,7 +87,7 @@ export default function Reports() {
       </div>
       <ScenarioPicker value={id} onChange={setId} />
 
-      <article className="mx-auto w-full max-w-4xl rounded-xl bg-white p-5 text-sm leading-relaxed text-slate-700 shadow-xl sm:p-10 print:max-w-none print:rounded-none print:p-0 print:shadow-none">
+      <article className="report-dark mx-auto w-full max-w-6xl rounded-xl bg-white p-5 text-sm leading-relaxed text-slate-700 shadow-xl sm:p-10 print:max-w-none print:rounded-none print:p-0 print:shadow-none">
         <header className="flex flex-wrap items-start justify-between gap-4 border-b-2 border-slate-900 pb-4">
           <div>
             <p className="text-xl font-bold tracking-tight text-slate-900">

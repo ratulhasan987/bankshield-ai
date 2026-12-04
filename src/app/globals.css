@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { background: radial-gradient(1200px 600px at 70% -10%, #0f2350 0%, #070d1c 60%) fixed; color: #cbd5e1; }
+:focus-visible { outline: 2px solid #3b82f6; outline-offset: 2px; }
+
+/* Idle traffic (blue) and attack flow (red) on dependency lines */
+.flow-idle { stroke-dasharray: 3 9; animation: dash 2.4s linear infinite; }
+.flow-atk { stroke-dasharray: 10 6; animation: dash 0.5s linear infinite; }
+@keyframes dash { to { stroke-dashoffset: -16; } }
+.fade-in { animation: fadein 0.5s ease both; }
+@keyframes fadein { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .flow-idle, .flow-atk, .fade-in { animation: none; } }
+@media print { .no-print { display: none !important; } body { background: #fff; color: #111; } main { margin: 0 !important; } }
